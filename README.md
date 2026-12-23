@@ -239,18 +239,18 @@ All required Julia packages are automatically installed, including:
 
 ## Documentation
 
-For detailed documentation, see the [docs](https://docs.sciml.ai/OrgMaintenanceScripts/dev/).
+For detailed documentation, see the [docs](https://sciml.github.io/OrgMaintenanceScripts.jl/dev/).
 
 ### Available Documentation
 
-  - [Code Formatting Guide](https://docs.sciml.ai/OrgMaintenanceScripts/dev/formatting/) - Automated Julia code formatting
-  - [Version Bumping & Registration](https://docs.sciml.ai/OrgMaintenanceScripts/dev/version_bumping/) - Semantic versioning and package registration
-  - [Explicit Imports Fixing](https://docs.sciml.ai/OrgMaintenanceScripts/dev/explicit_imports_fixing/) - Fix implicit and unused imports
-  - [Minimum Version Fixing](https://docs.sciml.ai/OrgMaintenanceScripts/dev/min_version_fixing/) - Fix compatibility bounds for downgrade CI
-  - [Version Check Finder](https://docs.sciml.ai/OrgMaintenanceScripts/dev/version_check_finder/) - Find and fix obsolete version checks
-  - [Compat Bumping](https://docs.sciml.ai/OrgMaintenanceScripts/dev/compat_bumping/) - Bump compat for major version updates
-  - [Invalidation Analysis](https://docs.sciml.ai/OrgMaintenanceScripts/dev/invalidation_analysis/) - Analyze method invalidations
-  - [Import Timing Analysis](https://docs.sciml.ai/OrgMaintenanceScripts/dev/import_timing_analysis/) - Measure package loading performance
+  - [Code Formatting Guide](https://sciml.github.io/OrgMaintenanceScripts.jl/dev/formatting/) - Automated Julia code formatting
+  - [Version Bumping & Registration](https://sciml.github.io/OrgMaintenanceScripts.jl/dev/version_bumping/) - Semantic versioning and package registration
+  - [Explicit Imports Fixing](https://sciml.github.io/OrgMaintenanceScripts.jl/dev/explicit_imports_fixing/) - Fix implicit and unused imports
+  - [Minimum Version Fixing](https://sciml.github.io/OrgMaintenanceScripts.jl/dev/min_version_fixing/) - Fix compatibility bounds for downgrade CI
+  - [Version Check Finder](https://sciml.github.io/OrgMaintenanceScripts.jl/dev/version_check_finder/) - Find and fix obsolete version checks
+  - [Compat Bumping](https://sciml.github.io/OrgMaintenanceScripts.jl/dev/compat_bumping/) - Bump compat for major version updates
+  - [Invalidation Analysis](https://sciml.github.io/OrgMaintenanceScripts.jl/dev/invalidation_analysis/) - Analyze method invalidations
+  - [Import Timing Analysis](https://sciml.github.io/OrgMaintenanceScripts.jl/dev/import_timing_analysis/) - Measure package loading performance
 
 ## Example Workflow
 
